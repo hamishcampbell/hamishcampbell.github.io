@@ -1,143 +1,75 @@
 <!DOCTYPE html>
 <!--
- ____   __   __    ____  _  _  __  ___ 
+ ____   __   __    ____  _  _  __  ___
 (  _ \ /  \ (  )  (  __)( \/ )(  )/ __)
- ) __/(  O )/ (_/\ ) _) / \/ \ )(( (__ 
+ ) __/(  O )/ (_/\ ) _) / \/ \ )(( (__
 (__)   \__/ \____/(____)\_)(_/(__)\___)
 
   by Hamish Campbell | Auckland | Aotearoa New Zealand
-
-  hn.campbell@gmail.com
 -->
+<html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <title>Auckland Downtown Proximity | Hamish Campbell | Polemic</title>
-    <meta name="description" content="">
-    <meta name="viewport" content="width=device-width">
-
-    
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@polemic">
-    <meta name="twitter:creator" content="@polemic">
-    <meta name="twitter:title" content="Auckland Downtown Proximity">
-    <meta name="twitter:description" content="This map shows the relationship between the &amp;quot;direct&amp;quot; (crow flies) distance
-and &amp;quot;shortest path&amp;quot; (via roads) from 1 Queen Street (downtown) and the 
-rest of Auckland, via the road network. Percentiles describe the relative 
-&amp;#39;directness&amp;#39; of the path - the lightest shade polygons are in the 10% most 
-direct paths to town, the darkest are the 10% least direct.
-">
-    <meta name="twitter:image:src" content="https://polemic.nz/assets/maps/20141107-AucklandDistanceRatio_Thumb.png">
-    
-
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Auckland Downtown Proximity | Hamish Campbell</title>
+    <meta name="description" content="Hamish Campbell: Director of Product Engineering at The Lever Room. Building engineering organisations that ship fast and solve hard problems in spatial technology.">
+    <meta property="og:title" content="Auckland Downtown Proximity">
+    <meta property="og:image" content="https://polemic.nz/assets/maps/20141107-AucklandDistanceRatio_Thumb.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon-32.png" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="stylesheet" href="/static/style.css">
-    <link rel="stylesheet" href="/static/font-awesome.css">
-    <link rel='stylesheet' type='text/css' href='//fonts.googleapis.com/css?family=Montserrat+Alternates'>
+    
     <link rel="alternate" type="application/rss+xml" title="RSS" href="https://polemic.nz/feed.xml">
-    <script type="text/javascript">
-      var _gaq = _gaq || [];
-      _gaq.push(['_setAccount', 'UA-35371727-1']);
-      _gaq.push(['_trackPageview']);
-      (function() {
-        var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-        ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
-        var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-      })();
-    </script>
 </head>
 <body>
-    <header>
-        <h1>Polemic</h1>
-        <p>Hamish Campbell &ndash; Aotearoa New Zealand</p>
-        <p class="ident">
-            <a href="http://github.com/hamishcampbell" target="_blank"><i class="icon-github"></i> GitHub</a> &ndash; 
-            <a href="http://twitter.com/polemic" target="_blank"><i class="icon-twitter"></i> Twitter</a> &ndash; 
-            <a href="http://linkedin.com/profile/view?id=55658318&amp;locale=en_US" target="_blank"><i class="icon-linkedin"></i> LinkedIn</a> &ndash; 
-            <a href="https://keybase.io/polemic" target="_blank"><i class="icon-key"></i> Keybase</a>
-        </p>
-    </header>
+    
+    <nav class="top"><a href="/">Hamish Campbell</a> / <a href="/archive/">Archive</a></nav>
+    
 
-    <div class="content">
-
-        <div id="crumbs">
-            <ul>
-                <li><a href="/"><span>Home</span></a></li>
-                
-                
-                <li><a><span>Auckland Downtown Proximity</span></a></li>
-                
-            </ul>
-        </div>
-
+    <main>
         <article>
-    <header>
-        <h1>Auckland Downtown Proximity</h1>
-        <p class="meta">07 November 2014</p>
-    </header>
+    <p class="archived">Archived post &mdash; kept for posterity, may be out of date.</p>
+    <h1>Auckland Downtown Proximity</h1>
+    <p class="meta">07 November 2014</p>
 
-    <div>
-        <div class="imagePreview">
+    <div class="imagePreview">
     <img src="/assets/maps/20141107-AucklandDistanceRatio.png" />
 </div>
-<p>This map shows the relationship between the &quot;direct&quot; (crow flies) distance
-and &quot;shortest path&quot; (via roads) from 1 Queen Street (downtown) and the 
+<p>This map shows the relationship between the “direct” (crow flies) distance
+and “shortest path” (via roads) from 1 Queen Street (downtown) and the 
 rest of Auckland, via the road network. Percentiles describe the relative 
-&#39;directness&#39; of the path - the lightest shade polygons are in the 10% most 
+‘directness’ of the path - the lightest shade polygons are in the 10% most 
 direct paths to town, the darkest are the 10% least direct.</p>
 
 <p>This is a very simplistic analysis. I had to create my own edge network
 that ignores speed limits, turn and one-way restrictions and assumes that
 any road that crosses another will intersect. Nevertheless, it was a lot
-of fun to make, and I&#39;ll post a detailed account of how it was made later. It would be easy to improve and apply to other areas. Leave a comment if you have suggestions!</p>
+of fun to make, and I’ll post a detailed account of how it was made later. It would be easy to improve and apply to other areas. Leave a comment if you have suggestions!</p>
 
-<h3>Downloads</h3>
+<h3 id="downloads">Downloads</h3>
 
 <p>Explore and download the final data set here:</p>
 
 <ul>
-<li><a href="https://koordinates.com/layer/7325-auckland-downtown-proximity-map/">Auckland Downtown Proximity Map</a></li>
+  <li><a href="https://koordinates.com/layer/7325-auckland-downtown-proximity-map/">Auckland Downtown Proximity Map</a></li>
 </ul>
 
-<h3>Datasources</h3>
+<h3 id="datasources">Datasources</h3>
 
 <ul>
-<li><a href="https://koordinates.com/layer/183-improved-nz-road-centrelines-august-2011/">Improved NZ Road Centrelines (August 2011)</a> (NZ Open GPS Maps)</li>
-<li><a href="https://data.linz.govt.nz/layer/1559-nz-coastlines-and-islands-polygons-topo-1250k/">NZ Coastlines and Islands Polygons (Topo 1:250k)</a> (LINZ)</li>
+  <li><a href="https://koordinates.com/layer/183-improved-nz-road-centrelines-august-2011/">Improved NZ Road Centrelines (August 2011)</a> (NZ Open GPS Maps)</li>
+  <li><a href="https://data.linz.govt.nz/layer/1559-nz-coastlines-and-islands-polygons-topo-1250k/">NZ Coastlines and Islands Polygons (Topo 1:250k)</a> (LINZ)</li>
 </ul>
 
 
-    </div>
-
-    <div class="clear"></div>
-
-    <div id="disqus_thread"></div>
-    <script type="text/javascript">
-        /* * * CONFIGURATION VARIABLES: EDIT BEFORE PASTING INTO YOUR WEBPAGE * * */
-        var disqus_shortname = 'polemic'; // required: replace example with your forum shortname
-
-        /* * * DON'T EDIT BELOW THIS LINE * * */
-        (function() {
-            var dsq = document.createElement('script'); dsq.type = 'text/javascript'; dsq.async = true;
-            dsq.src = '//' + disqus_shortname + '.disqus.com/embed.js';
-            (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(dsq);
-        })();
-    </script>
 </article>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
-
-    </div>
+    </main>
 
     <footer>
-        <span><a href="http://creativecommons.org/licenses/by/4.0/" target="_blank">CC-BY-NC</a> &copy; Hamish Campbell</span>
-        <p class="ident">
-            <a href="http://github.com/hamishcampbell" target="_blank"><i class="icon-github"></i> GitHub</a> &ndash; 
-            <a href="http://twitter.com/polemic" target="_blank"><i class="icon-twitter"></i> Twitter</a> &ndash; 
-            <a href="http://linkedin.com/profile/view?id=55658318&amp;locale=en_US" target="_blank"><i class="icon-linkedin"></i> LinkedIn</a> &ndash; 
-            <a href="https://keybase.io/polemic" target="_blank"><i class="icon-key"></i> Keybase</a>
-        </p>
+        <a href="/archive/">Archive</a>
     </footer>
-
-    <script src="//ajax.googleapis.com/ajax/libs/dojo/1.10.1/dojo/dojo.js"></script>
-    <script src="/static/site.js"></script>
-    <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 </body>
+</html>
